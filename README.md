@@ -182,6 +182,14 @@ Verhängnis is a first-person shooter for Windows built in C++ with hardware-acc
 
 ---
 
+### [CaveDroneSim](https://github.com/makarov-mm/cave-drone)
+
+A fleet of simulated quadrotors explores a procedurally generated cave without a map. As the drones scan the tunnels with lidar, they build a shared voxel map and choose different unexplored passages to survey. The simulator runs on Windows and is written in C++ with OpenGL 3.3.
+
+[![Split view of a cave tunnel above and a quadrotor inside its green lidar map below](images/cave-drone.png)](https://github.com/makarov-mm/cave-drone)
+
+---
+
 ### Vulkan Ray Tracing Scene Editor
 Interactive scene editor using hardware-accelerated ray tracing through the Vulkan RT extensions.
 
