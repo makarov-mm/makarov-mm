@@ -174,6 +174,14 @@ The development catalogue also includes snooker, curling, Go and mahjong solitai
 
 ---
 
+### Verhängnis
+
+Verhängnis is a first-person shooter for Windows built in C++ with hardware-accelerated Vulkan ray tracing. Each new campaign generates a different route through nine levels. You can fight from an upper gallery or take a shortcut beneath it as you search for the key and battle the guards protecting the exit portal.
+
+![An illuminated turbine overlooks a water channel in the industrial intake hall](images/verhaengnis.jpg)
+
+---
+
 ### Vulkan Ray Tracing Scene Editor
 Interactive scene editor using hardware-accelerated ray tracing through the Vulkan RT extensions.
 
