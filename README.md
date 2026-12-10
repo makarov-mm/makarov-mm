@@ -153,6 +153,8 @@ Each module is a focused educational model with its own assumptions, scales and 
 
 [Steam](https://store.steampowered.com/app/5447230/) · [Microsoft Store](https://apps.microsoft.com/detail/9MWFBPB7TXHR) · [Website](https://makarovphysics.com/)
 
+![Makarov Astronomy Suite carousel](images/makarov_astronomy_suite_.png)
+
 ---
 
 ### Makarov Earth Suite
@@ -160,6 +162,8 @@ Each module is a focused educational model with its own assumptions, scales and 
 I use Earth Suite to explore how heat, water and rock move on different scales. In the sea-breeze model, follow the air inland at the surface and back out to sea higher up. Run the model through the night to see how the circulation responds as the land cools.
 
 Other experiments follow runoff after rain, motion at a plate boundary and tsunami propagation. The Windows application is in development. [Earth experiments](https://makarovphysics.com/earth/)
+
+![Makarov Earth Suite carousel](images/makarov_earth_suite_.png)
 
 ---
 
@@ -169,6 +173,8 @@ Engineering Suite is a workshop for mechanisms, machines and control. In a plane
 
 The mechanisms use the shared 3D physics engine for joints, loads and drives. The same workshop also houses a tiltrotor, a packaging line and a CNC mill. The Windows application is in development. [Engineering experiments](https://makarovphysics.com/engineering/)
 
+![Makarov Engineering Suite carousel](images/makarov_engineering_suite_.png)
+
 ---
 
 ### Makarov Games Suite
@@ -176,6 +182,8 @@ The mechanisms use the shared 3D physics engine for joints, loads and drives. Th
 After the break in eight-ball, the physics solver has to resolve a sequence of ball contacts. A chessboard can sit still for seconds while the computer considers its reply. I cache the geometry of the board and stationary pieces so that moving a chess piece or flipping a Reversi disc can be rendered separately.
 
 The development catalogue also includes snooker, curling, Go and mahjong solitaire.
+
+![Makarov Games Suite carousel](images/makarov_games_suite_.png)
 
 ---
 
