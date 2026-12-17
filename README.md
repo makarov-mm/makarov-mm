@@ -18,16 +18,16 @@ Open to remote positions across Germany and the EU, or hybrid in Munich.
 
 In 2004 I wrote a physics lab in Delphi 7 and OpenGL for classroom demonstrations. Today I develop six Windows applications on the same C# and OpenGL platform. A black hole and a game of eight-ball share a renderer, but each has its own model of what happens next. [Original Delphi source](https://github.com/makarov-mm/MakarovPhysics) · [Watch all six Suites in 35 seconds](https://vimeo.com/1245614855)
 
-| Suite | Catalogue | Watch a demo | Availability |
+| Suite | Windows catalogue | Watch a demo | Availability |
 |---|---:|---|---|
-| [Physics](#makarov-physics-suite) | 200 modules | [Tokamak and pendulum wave](https://vimeo.com/1245615652) | [Steam](https://store.steampowered.com/app/4861360/Makarov_Physics_Suite/) · [Microsoft Store](https://apps.microsoft.com/detail/9P23373JLGVF) |
-| [Math](#makarov-math-suite) | 160 modules | [Origami and the Hopf fibration](https://vimeo.com/1245615935) | [Steam](https://store.steampowered.com/app/5204230/Makarov_Math_Suite/) · [Microsoft Store](https://apps.microsoft.com/detail/9P5K9QRHHKKP) |
-| [Astronomy](#makarov-astronomy-suite) | 120 modules | [Black hole and galaxy encounter](https://vimeo.com/1245616056) | [Steam](https://store.steampowered.com/app/5447230/) · [Microsoft Store](https://apps.microsoft.com/detail/9MWFBPB7TXHR) |
-| [Engineering](#makarov-engineering-suite) | 160 entries | [Tiltrotor and cable robot](https://vimeo.com/1245616208) | In development |
-| [Earth](#makarov-earth-suite) | 80 entries | [Sea breeze and tsunami](https://vimeo.com/1245616348) | In development |
-| [Games](#makarov-games-suite) | 25 entries | [Eight-ball, chess and curling](https://vimeo.com/1245616428) | In development |
+| [Physics](#makarov-physics-suite) | 250 modules | [Tokamak and pendulum wave](https://vimeo.com/1245615652) | [Steam](https://store.steampowered.com/app/4861360/Makarov_Physics_Suite/) · [Microsoft Store](https://apps.microsoft.com/detail/9P23373JLGVF) |
+| [Math](#makarov-math-suite) | 250 modules | [Origami and the Hopf fibration](https://vimeo.com/1245615935) | [Steam](https://store.steampowered.com/app/5204230/Makarov_Math_Suite/) · [Microsoft Store](https://apps.microsoft.com/detail/9P5K9QRHHKKP) |
+| [Astronomy](#makarov-astronomy-suite) | 250 modules | [Black hole and galaxy encounter](https://vimeo.com/1245616056) | [Steam](https://store.steampowered.com/app/5447230/) · [Microsoft Store](https://apps.microsoft.com/detail/9MWFBPB7TXHR) |
+| [Engineering](#makarov-engineering-suite) | 250 modules | [Tiltrotor and cable robot](https://vimeo.com/1245616208) | [Wishlist on Steam](https://store.steampowered.com/app/5770870/Makarov_Engineering_Suite/) |
+| [Earth](#makarov-earth-suite) | 80 modules | [Sea breeze and tsunami](https://vimeo.com/1245616348) | In development |
+| [Games](#makarov-games-suite) | 36 modules | [Eight-ball, chess and curling](https://vimeo.com/1245616428) | In development |
 
-Counts for Engineering, Earth and Games refer to their development catalogues. Some experiments appear in more than one Suite.
+These counts reflect the current Windows catalogues. Store builds may have fewer modules, and some experiments appear in more than one Suite.
 
 [Browse the experiments](https://makarovphysics.com/) · Read the story on [DEV (English)](https://dev.to/makarov_mm/how-my-delphi-physics-lab-grew-into-makarov-suites-498o), [Qiita (日本語)](https://qiita.com/makarov-mm/items/4b6c5467db99d37b4ede) or [Zenn (日本語)](https://zenn.dev/makarov/articles/2e456c2fa7d76c).
 
@@ -41,7 +41,7 @@ Enterprise development is my professional foundation: C#, .NET/.NET Core, ASP.NE
 
 I modernize systems that businesses still rely on: Delphi/Object Pascal with InterBase, Firebird and ADO; .NET Framework, WinForms, WebForms and ASP.NET MVC. The work means understanding undocumented behavior, untangling business logic and data access, improving SQL performance, and moving components to modern .NET without disrupting daily operations.
 
-Physics and computer graphics are a long-running personal pursuit. I build 2D/3D visualizations, renderers, ray/path tracers and physics engines from first principles: rigid bodies, fluids, particles, fields and numerical solvers. I use C#, C++, Rust and Swift with OpenGL, Vulkan, DirectX 12, Metal, CUDA/OpenCL and shaders; GDI+/Direct2D for 2D graphics, Python for numerical verification, and Erlang/Elixir for concurrent simulation experiments. I independently develop Makarov Suites. Physics, Math and Astronomy are available on Steam and the Microsoft Store. Engineering, Earth and Games are in development.
+Physics and computer graphics are a long-running personal pursuit. I build 2D/3D visualizations, renderers, ray/path tracers and physics engines from first principles: rigid bodies, fluids, particles, fields and numerical solvers. I use C#, C++, Rust and Swift with OpenGL, Vulkan, DirectX 12, Metal, CUDA/OpenCL and shaders; GDI+/Direct2D for 2D graphics, Python for numerical verification, and Erlang/Elixir for concurrent simulation experiments. I independently develop Makarov Suites. Physics, Math and Astronomy are available on Steam and the Microsoft Store. Engineering is open for wishlisting on Steam. I’m also working on Earth and Games.
 
 I have built and administered my own Linux servers, configured Apache and deployed backend services. My infrastructure experience also includes Windows Server, IIS, Bash, PowerShell, Git and automated delivery. I use Node.js/JavaScript and Python for backend development, scripting and tooling, with experience in Java, Spring and Hibernate.
 
@@ -60,7 +60,7 @@ Mein beruflicher Schwerpunkt ist die Enterprise-Entwicklung: C#, .NET/.NET Core,
 
 Ich modernisiere gewachsene Systeme: Delphi/Object Pascal mit InterBase, Firebird und ADO sowie .NET Framework, WinForms, WebForms und ASP.NET MVC. Dabei erschließe ich undokumentiertes Verhalten, entflechte Geschäftslogik und Datenzugriffe, optimiere SQL und überführe Komponenten schrittweise in modernes .NET, während der laufende Betrieb erhalten bleibt.
 
-Physik und Computergrafik begleiten mich seit vielen Jahren. Ich entwickle eigene 2D-/3D-Visualisierungen, Renderer, Ray-/Pathtracer und Physik-Engines: Starrkörper, Fluide, Partikel, Felder und numerische Solver. Dafür nutze ich C#, C++, Rust und Swift mit OpenGL, Vulkan, DirectX 12, Metal, CUDA/OpenCL und Shadern; GDI+/Direct2D für 2D-Grafik, Python zur numerischen Verifikation und Erlang/Elixir für nebenläufige Simulationsexperimente. Ich entwickle die Makarov Suites eigenständig. Physics, Math und Astronomy sind auf Steam und im Microsoft Store erhältlich. An Engineering, Earth und Games arbeite ich derzeit.
+Physik und Computergrafik begleiten mich seit vielen Jahren. Ich entwickle eigene 2D-/3D-Visualisierungen, Renderer, Ray-/Pathtracer und Physik-Engines: Starrkörper, Fluide, Partikel, Felder und numerische Solver. Dafür nutze ich C#, C++, Rust und Swift mit OpenGL, Vulkan, DirectX 12, Metal, CUDA/OpenCL und Shadern; GDI+/Direct2D für 2D-Grafik, Python zur numerischen Verifikation und Erlang/Elixir für nebenläufige Simulationsexperimente. Ich entwickle die Makarov Suites eigenständig. Physics, Math und Astronomy sind auf Steam und im Microsoft Store erhältlich. Engineering lässt sich auf Steam bereits auf die Wunschliste setzen. Earth und Games sind in Entwicklung.
 
 Ich habe eigene Linux-Server aufgebaut und administriert, Apache konfiguriert und Backend-Dienste bereitgestellt. Hinzu kommen Windows Server, IIS, Bash, PowerShell, Git und automatisierte Deployment-Prozesse. Node.js/JavaScript und Python nutze ich für Backends, Skripte und Werkzeuge; Erfahrung habe ich auch mit Java, Spring und Hibernate.
 
@@ -98,19 +98,19 @@ Fluid dynamics, N-body gravitation, rigid body dynamics, finite difference and s
 
 The Windows applications use C# and .NET, an in-house module host and UI, a custom OpenGL renderer, and native CUDA, OpenCL or Vulkan computation in supported modules. The numerical models and rendering are developed without an off-the-shelf game engine. Each product's manifest selects its modules, carousel and resources; shared experiments use the same implementation across products.
 
-Verification combines independent Python reference calculations, analytical solutions, conservation laws and numerical regression tests. Release checks cover product boundaries, localization, shaders, resources and packaging. Models document their assumptions and limits. A native macOS codebase in Swift and Metal is developed alongside Windows, with module coverage and visual parity tracked separately.
+Verification combines independent Python reference calculations, analytical solutions, conservation laws and numerical regression tests. Release checks cover product boundaries, localization, shaders, resources and packaging. Models document their assumptions and limits. A native macOS codebase in Swift and Metal is developed alongside Windows, with module coverage and visual parity tracked separately. I’m also prototyping an iPhone and iPad app in SwiftUI and Metal. Its first experiment lets you change a planet’s orbit and compare its period and closest and farthest distances from the star.
 
 The interface is multilingual. Windows support includes Simplified Chinese, Japanese and Korean, bundled fonts and IME input. Translation depth varies by module; catalogue translations and complete experiment translations are tracked separately.
 
 ### Makarov Physics Suite
 
-**200 interactive modules** covering mechanics, oscillations, fluids, waves, optics, electromagnetism, thermodynamics, quantum physics and nonlinear systems. Available on Steam and Microsoft Store.
+**250 interactive modules** covering mechanics, oscillations, fluids, waves, optics, electromagnetism, thermodynamics, quantum physics and nonlinear systems. Available on Steam and Microsoft Store.
 
-The collection ranges from individual experiments to machines you can operate: guide a robot arm, drive a forklift, balance a platform, inspect an engine, explore airflow around obstacles or follow particles in electromagnetic fields. Detailed apparatus, cutaways, materials, lighting and camera controls make the mechanism visible while measurements show what the model is doing.
+Drive a forklift, guide a robot arm or watch a magnetic crane pick up and release a load. In the lidar experiment, you can follow a car’s scanner as it maps its surroundings. Detailed apparatus, cutaways, materials, lighting and camera controls make the mechanism visible while measurements show what the model is doing.
 
 The numerical work includes rigid-body dynamics with joints and contacts, lattice-Boltzmann and SPH fluids, granular and continuum models, Barnes–Hut gravitation, FDTD electromagnetics, spectral quantum solvers and ray tracing. Selected fluid and particle modules support GPU computation; the available backends depend on the module and hardware.
 
-[Steam](https://store.steampowered.com/app/4861360/Makarov_Physics_Suite/) · [Microsoft Store](https://apps.microsoft.com/detail/9P23373JLGVF) · [Website](https://makarovphysics.com/)
+[Steam](https://store.steampowered.com/app/4861360/Makarov_Physics_Suite/) · [Microsoft Store](https://apps.microsoft.com/detail/9P23373JLGVF) · [Physics experiments](https://makarovphysics.com/physics/)
 
 [![Makarov Physics Suite](images/makarov_physics_suite_.png)](https://store.steampowered.com/app/4861360/Makarov_Physics_Suite/)
 
@@ -118,9 +118,9 @@ The numerical work includes rigid-body dynamics with joints and contacts, lattic
 
 ### Makarov Math Suite
 
-**160 interactive modules in eight rings of twenty**, built on the same platform. Available on Steam and Microsoft Store.
+**250 interactive modules in ten rings of 25.** Available on Steam and Microsoft Store.
 
-The aim is to make mathematical structures something you can manipulate and measure: fold a sheet, change a transformation, explore a surface, follow an algorithm or watch a probability distribution form.
+Drill a hole through a sphere and measure the volume of the ring that remains. What happens if you start with a larger sphere but keep the ring’s height the same?
 
 - **Geometry and topology:** origami, dissections, curves of constant width, polyhedron unfolding, Möbius strips, knots, non-orientable surfaces, 4D sections and the Hopf fibration.
 - **Fractals and dynamics:** Mandelbrot and Julia sets, chaos, attractors, the logistic map, cellular automata and growth.
@@ -131,7 +131,7 @@ The aim is to make mathematical structures something you can manipulate and meas
 
 The diagrams and 3D scenes are computed from the parameters. Exact identities and combinatorial results are checked alongside numerical approximations, with tolerances where the method requires them.
 
-[Steam](https://store.steampowered.com/app/5204230/Makarov_Math_Suite/) · [Microsoft Store](https://apps.microsoft.com/detail/9P5K9QRHHKKP) · [Website](https://makarovphysics.com/)
+[Steam](https://store.steampowered.com/app/5204230/Makarov_Math_Suite/) · [Microsoft Store](https://apps.microsoft.com/detail/9P5K9QRHHKKP) · [Math experiments](https://makarovphysics.com/math/)
 
 [![Makarov Math Suite](images/makarov_math_suite_.png)](https://store.steampowered.com/app/5204230/Makarov_Math_Suite/)
 
@@ -139,9 +139,9 @@ The diagrams and 3D scenes are computed from the parameters. Exact identities an
 
 ### Makarov Astronomy Suite
 
-**120 interactive modules in six rings of twenty.** Available on Steam and the Microsoft Store.
+**250 interactive modules in ten rings of 25.** Available on Steam and the Microsoft Store.
 
-An astronomy laboratory for exploring planets, stars, galaxies, cosmology and spacecraft. Change the conditions, move around a 3D scene, and connect what you see with the quantities being measured.
+Choose departure and arrival dates for a trip to Mars and see how they affect the velocity change the journey requires. Other experiments trace a free-return trajectory around the Moon and show how a spacecraft can navigate by pulsars.
 
 - **Planets and the sky:** seasons, eclipses, lunar phases, Saturn's rings, planetary interiors, atmospheres and exoplanet observations.
 - **Orbits and gravity:** N-body systems, resonances, Lagrange points, orbital transfers, rendezvous, solar sails and star clusters.
@@ -151,7 +151,7 @@ An astronomy laboratory for exploring planets, stars, galaxies, cosmology and sp
 
 Each module is a focused educational model with its own assumptions, scales and measurements. The hardware scenes combine orbital or mechanical calculations with controls, cutaways and views of the working parts.
 
-[Steam](https://store.steampowered.com/app/5447230/) · [Microsoft Store](https://apps.microsoft.com/detail/9MWFBPB7TXHR) · [Website](https://makarovphysics.com/)
+[Steam](https://store.steampowered.com/app/5447230/) · [Microsoft Store](https://apps.microsoft.com/detail/9MWFBPB7TXHR) · [Astronomy experiments](https://makarovphysics.com/astronomy/)
 
 ![Makarov Astronomy Suite carousel](images/makarov_astronomy_suite_.png)
 
@@ -159,9 +159,11 @@ Each module is a focused educational model with its own assumptions, scales and 
 
 ### Makarov Earth Suite
 
+**80 interactive modules.** In development for Windows.
+
 I use Earth Suite to explore how heat, water and rock move on different scales. In the sea-breeze model, follow the air inland at the surface and back out to sea higher up. Run the model through the night to see how the circulation responds as the land cools.
 
-Other experiments follow runoff after rain, motion at a plate boundary and tsunami propagation. The Windows application is in development. [Earth experiments](https://makarovphysics.com/earth/)
+Other experiments follow runoff after rain, motion at a plate boundary and tsunami propagation. [Earth experiments](https://makarovphysics.com/earth/)
 
 ![Makarov Earth Suite carousel](images/makarov_earth_suite_.png)
 
@@ -169,9 +171,11 @@ Other experiments follow runoff after rain, motion at a plate boundary and tsuna
 
 ### Makarov Engineering Suite
 
+**250 interactive modules in ten rings of 25.** The planned release date on [Steam](https://store.steampowered.com/app/5770870/Makarov_Engineering_Suite/) is 30 December 2026.
+
 Engineering Suite is a workshop for mechanisms, machines and control. In a planetary gearbox, you can follow the motion of the sun gear, planet gears and carrier. In the cable robot, several winches move a single platform by changing cable lengths.
 
-The mechanisms use the shared 3D physics engine for joints, loads and drives. The same workshop also houses a tiltrotor, a packaging line and a CNC mill. The Windows application is in development. [Engineering experiments](https://makarovphysics.com/engineering/)
+The mechanisms use the shared 3D physics engine for joints, loads and drives. The same workshop also houses a tiltrotor, a packaging line and a CNC mill. In the materials experiments, you can stretch a specimen until it narrows, bend a paper clip until it breaks or see how a weld distorts a workpiece. [Engineering experiments](https://makarovphysics.com/engineering/)
 
 ![Makarov Engineering Suite carousel](images/makarov_engineering_suite_.png)
 
@@ -179,9 +183,11 @@ The mechanisms use the shared 3D physics engine for joints, loads and drives. Th
 
 ### Makarov Games Suite
 
+**36 game modules.** In development for Windows.
+
 After the break in eight-ball, the physics solver has to resolve a sequence of ball contacts. A chessboard can sit still for seconds while the computer considers its reply. I cache the geometry of the board and stationary pieces so that moving a chess piece or flipping a Reversi disc can be rendered separately.
 
-The development catalogue also includes snooker, curling, Go and mahjong solitaire.
+The catalogue also includes snooker, curling, Go and mahjong solitaire. The third ring adds bowling, carrom, air hockey and puzzles such as Sudoku and Minesweeper. [Browse the games](https://makarovphysics.com/games/)
 
 ![Makarov Games Suite carousel](images/makarov_games_suite_.png)
 
@@ -326,7 +332,7 @@ Russian and Ukrainian: native. English: professional working proficiency. German
 - Zenn: [zenn.dev/makarov](https://zenn.dev/makarov)
 - Linktr: [linktr.ee/makarovmm](http://linktr.ee/makarovmm)
 - Makarov Suites: [makarovphysics.com](https://makarovphysics.com/)
-- Steam: [Makarov Physics Suite](https://store.steampowered.com/app/4861360/Makarov_Physics_Suite/), [Makarov Math Suite](https://store.steampowered.com/app/5204230/Makarov_Math_Suite/), [Makarov Astronomy Suite](https://store.steampowered.com/app/5447230/)
+- Steam: [Makarov Physics Suite](https://store.steampowered.com/app/4861360/Makarov_Physics_Suite/), [Makarov Math Suite](https://store.steampowered.com/app/5204230/Makarov_Math_Suite/), [Makarov Astronomy Suite](https://store.steampowered.com/app/5447230/), [Makarov Engineering Suite](https://store.steampowered.com/app/5770870/Makarov_Engineering_Suite/) (wishlist)
 - Microsoft Store: [Makarov Physics Suite](https://apps.microsoft.com/detail/9P23373JLGVF), [Makarov Math Suite](https://apps.microsoft.com/detail/9P5K9QRHHKKP), [Makarov Astronomy Suite](https://apps.microsoft.com/detail/9MWFBPB7TXHR)
 - Location: Munich, Bavaria, Germany
 - Availability: open to remote roles in Germany and the EU, or hybrid in Munich
