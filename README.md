@@ -112,7 +112,7 @@ The numerical work includes rigid-body dynamics with joints and contacts, lattic
 
 [Steam](https://store.steampowered.com/app/4861360/Makarov_Physics_Suite/) · [Microsoft Store](https://apps.microsoft.com/detail/9P23373JLGVF) · [Physics experiments](https://makarovphysics.com/physics/)
 
-[![Makarov Physics Suite](images/makarov_physics_suite_.png)](https://store.steampowered.com/app/4861360/Makarov_Physics_Suite/)
+[![Makarov Physics Suite](images/makarov_physics_suite_1.png)](https://store.steampowered.com/app/4861360/Makarov_Physics_Suite/)
 
 ---
 
@@ -133,7 +133,7 @@ The diagrams and 3D scenes are computed from the parameters. Exact identities an
 
 [Steam](https://store.steampowered.com/app/5204230/Makarov_Math_Suite/) · [Microsoft Store](https://apps.microsoft.com/detail/9P5K9QRHHKKP) · [Math experiments](https://makarovphysics.com/math/)
 
-[![Makarov Math Suite](images/makarov_math_suite_.png)](https://store.steampowered.com/app/5204230/Makarov_Math_Suite/)
+[![Makarov Math Suite](images/makarov_math_suite_1.png)](https://store.steampowered.com/app/5204230/Makarov_Math_Suite/)
 
 ---
 
@@ -153,7 +153,7 @@ Each module is a focused educational model with its own assumptions, scales and 
 
 [Steam](https://store.steampowered.com/app/5447230/) · [Microsoft Store](https://apps.microsoft.com/detail/9MWFBPB7TXHR) · [Astronomy experiments](https://makarovphysics.com/astronomy/)
 
-![Makarov Astronomy Suite carousel](images/makarov_astronomy_suite_.png)
+![Makarov Astronomy Suite carousel](images/makarov_astronomy_suite_1.png)
 
 ---
 
@@ -177,7 +177,7 @@ Engineering Suite is a workshop for mechanisms, machines and control. In a plane
 
 The mechanisms use the shared 3D physics engine for joints, loads and drives. The same workshop also houses a tiltrotor, a packaging line and a CNC mill. In the materials experiments, you can stretch a specimen until it narrows, bend a paper clip until it breaks or see how a weld distorts a workpiece. [Engineering experiments](https://makarovphysics.com/engineering/)
 
-![Makarov Engineering Suite carousel](images/makarov_engineering_suite_.png)
+![Makarov Engineering Suite carousel](images/makarov_engineering_suite_1.png)
 
 ---
 
