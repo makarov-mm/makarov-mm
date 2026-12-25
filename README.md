@@ -10,8 +10,6 @@ Enterprise backend, desktop applications, legacy modernization, and GPU physics 
 
 20 years of professional software development. I write production line-of-business systems in C# and .NET, and I have been writing real-time physics simulations on the GPU since 2004, first in Delphi and OpenGL, now in Vulkan, DirectX 12, Metal, and CUDA.
 
-Open to remote positions across Germany and the EU, or hybrid in Munich.
-
 ---
 
 ## Makarov Suites
@@ -49,7 +47,7 @@ On the frontend, I work with Angular, TypeScript, JavaScript, HTML5, CSS, Sass/S
 
 My AI work includes Python/LLM prototypes at PACS to evaluate integration into existing business systems, and a convolutional neural network implemented from scratch in Rust. I also use AI tools in development, with code review, tests and numerical checks guiding what I ship.
 
-Based in Munich; open to local or remote roles that value technical ownership, curiosity and depth.
+Based in Munich.
 [linkedin.com/in/makarov-mm](https://www.linkedin.com/in/makarov-mm)
 
 ---
@@ -68,7 +66,7 @@ Im Frontend arbeite ich mit Angular, TypeScript, JavaScript, HTML5, CSS, Sass/SC
 
 Meine KI-Arbeit umfasst Python-/LLM-Prototypen zur Prüfung einer Integration in bestehende Systeme sowie ein selbst implementiertes Convolutional Neural Network in Rust. Ich nutze KI-Werkzeuge auch in der Entwicklung und prüfe die Ergebnisse mit Code-Reviews, Tests und numerischen Vergleichen.
 
-Ich lebe in München und suche Aufgaben vor Ort oder remote, mit technischer Verantwortung, Gestaltungsspielraum und fachlicher Tiefe.
+Ich lebe in München.
 [linkedin.com/in/makarov-mm](https://www.linkedin.com/in/makarov-mm)
 
 ---
@@ -153,7 +151,7 @@ Each module is a focused educational model with its own assumptions, scales and 
 
 [Steam](https://store.steampowered.com/app/5447230/) · [Microsoft Store](https://apps.microsoft.com/detail/9MWFBPB7TXHR) · [Astronomy experiments](https://makarovphysics.com/astronomy/)
 
-![Makarov Astronomy Suite carousel](images/makarov_astronomy_suite_1.png)
+![Makarov Astronomy Suite catalogue arranged in ten rings against a star field](images/makarov_astronomy_suite_1.png)
 
 ---
 
@@ -193,11 +191,37 @@ The catalogue also includes snooker, curling, Go and mahjong solitaire. The thir
 
 ---
 
-### Verhängnis
+### Stahlhölle
 
-Verhängnis is a first-person shooter for Windows built in C++ with hardware-accelerated Vulkan ray tracing. Each new campaign generates a different route through nine levels. You can fight from an upper gallery or take a shortcut beneath it as you search for the key and battle the guards protecting the exit portal.
+I built Stahlhölle, a Windows first-person shooter in C++ with a custom Vulkan ray tracer. The nine-level campaign runs from the flooded Intake to the Citadel. Each run generates new routes through four-storey complexes with loops, lifts and shortcuts. Find the key and clear the guards to open the next portal. The game also includes offline Deathmatch against bots.
+
+Live RT handles real-time lighting during play. Path Trace accumulates samples for detailed stills, and Photo Mode gives you a free camera with focus and aperture controls. On GPUs without hardware ray tracing, the renderer uses a compute-based BVH ray tracer.
+
+[Original C++ source](https://github.com/makarov-mm/stahlhoelle) · [Windows x64 downloads](https://github.com/makarov-mm/stahlhoelle-public) · [Rattle port](https://github.com/makarov-mm/stahlhoelle-rattle)
+
+The Rattle port runs campaign generation and gameplay simulation in a Rattle worker under WSL 2. The Windows application handles Vulkan rendering, audio and menus in C++.
 
 ![An illuminated turbine overlooks a water channel in the industrial intake hall](images/verhaengnis.jpg)
+
+---
+
+### Octane Rivals
+
+I’m developing a Windows racing game in C++ and Vulkan 1.3. It has eight original fictional cars, twelve circuits and a six-league career, plus single races, ghost time trials and drift practice. AI drivers have distinct racing styles and adjust to changing grip as the road gets wet, dries or accumulates snow. The renderer supports ray-traced reflections on water, paint and glass.
+
+| Race at Azure Coast | Car selection and specifications |
+| --- | --- |
+| ![Chase-camera view of four cars racing along the Azure Coast circuit](images/octane-rivals-race.jpg) | ![The yellow Iskra 16 on the car selection screen with performance data](images/octane-rivals-car-selection.jpg) |
+
+---
+
+### Skyborne Rivals
+
+I’m developing a single-player Windows air combat game in C++ and Vulkan 1.3. Its 51-mission campaign spans twelve landscapes, with dogfights, air races, bomber interceptions and strikes against ground and naval targets. Custom Air Battles let you choose the aircraft, terrain and weather. Harbor Patrol follows a sortie from takeoff to landing. The engine generates the aircraft and landscapes, and the ten aircraft have distinct flight characteristics.
+
+| Ember Isle | Jade Pillars |
+| --- | --- |
+| ![A Halyx jet banking beside the active volcano on Ember Isle](images/skyborne-rivals-ember-isle.jpg) | ![A Quillon propeller aircraft banking over the limestone islands of Jade Pillars](images/skyborne-rivals-jade-pillars.jpg) |
 
 ---
 
@@ -335,7 +359,6 @@ Russian and Ukrainian: native. English: professional working proficiency. German
 - Steam: [Makarov Physics Suite](https://store.steampowered.com/app/4861360/Makarov_Physics_Suite/), [Makarov Math Suite](https://store.steampowered.com/app/5204230/Makarov_Math_Suite/), [Makarov Astronomy Suite](https://store.steampowered.com/app/5447230/), [Makarov Engineering Suite](https://store.steampowered.com/app/5770870/Makarov_Engineering_Suite/) (wishlist)
 - Microsoft Store: [Makarov Physics Suite](https://apps.microsoft.com/detail/9P23373JLGVF), [Makarov Math Suite](https://apps.microsoft.com/detail/9P5K9QRHHKKP), [Makarov Astronomy Suite](https://apps.microsoft.com/detail/9MWFBPB7TXHR)
 - Location: Munich, Bavaria, Germany
-- Availability: open to remote roles in Germany and the EU, or hybrid in Munich
 
 ---
 
