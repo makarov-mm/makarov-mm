@@ -340,6 +340,7 @@ Russian and Ukrainian: native. English: professional working proficiency. German
 
 - GitHub: [github.com/makarov-mm](https://github.com/makarov-mm)
 - LinkedIn: [linkedin.com/in/makarov-mm](https://www.linkedin.com/in/makarov-mm)
+- Patreon: [patreon.com/makarov_mm](https://patreon.com/makarov_mm)
 - Threads: [threads.com/@m.m.makarov](https://www.threads.com/@m.m.makarov)
 - Twitter: [x.com/makarov_bayern](https://x.com/makarov_bayern)
 - Dev.to: [dev.to/makarov_mm](https://dev.to/makarov_mm)
